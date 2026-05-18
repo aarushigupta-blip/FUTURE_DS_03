@@ -1,0 +1,29 @@
+
+FUNNEL ANALYSIS REPORT
+
+Key Funnel Metrics
+-------------------
+Total Leads: 45,211
+Engaged Users: 22,551
+Qualified Leads: 30,049
+Conversions: 5,289
+
+Conversion Rates
+-------------------
+Contact to Engaged: 49.88%
+Engaged to Qualified: 133.25%
+Qualified to Converted: 17.6%
+
+Key Drop-off Insights
+----------------------
+1. Significant user drop-off occurs during the engagement stage.
+2. Only a small portion of qualified leads convert successfully.
+3. Long call duration is positively linked to conversion probability.
+
+Actionable Recommendations
+---------------------------
+1. Improve targeting strategy to attract higher-quality leads.
+2. Optimize customer engagement calls and follow-up timing.
+3. Use personalized offers for qualified leads.
+4. Reduce campaign fatigue by limiting excessive contact attempts.
+5. Create automated nurturing campaigns for unconverted users.
